@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Mini Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mini Shop</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html" class="checkout-btn">Checkout</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our Products</h2>
+        <input type="text" id="search" placeholder="Search Products...">
+<select id="sort">
+    <option value="">Sort By</option>
+    <option value="low-high">Price: Low → High</option>
+    <option value="high-low">Price: High → Low</option>
+</select>
+<div class="product-list"></div>
+        <div class="product-list">
+            <!-- প্রডাক্ট কার্ড গুলো এখানে থাকবে -->
+        </div>
+    </main>
+
+    <script src="products.js"></script>
+</body>
+</html>

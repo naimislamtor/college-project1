@@ -35,6 +35,12 @@
                 <input
                     class="input-field"
                     type="text"
+                    placeholder="Full Name"
+                    required
+                />
+                <input
+                    class="input-field"
+                    type="text"
                     placeholder="Address"
                     required
                 />
@@ -42,12 +48,6 @@
                     class="input-field"
                     type="text"
                     placeholder="Phone Number"
-                    required
-                />
-                <input
-                    class="input-field"
-                    type="text"
-                    placeholder="Full Name"
                     required
                 />
 
@@ -69,18 +69,22 @@
                     <p
                         id="discount-msg"
                         class="discount-msg"
-                        style="color: green; font-weight: bold"
+                        style="color: green; font-size: 22px; font-weight: 900"
                     ></p>
                 </div>
 
                 <!-- Place Order -->
-                <button class="submit-btn" type="submit">Place Order</button>
+                <div class="place-order">
+                    <p id="total" class="total-amount"></p>
+                    <button class="btn-primary btn" type="submit">
+                        Place Order
+                    </button>
+                </div>
             </form>
 
             <!-- Total Amount -->
-            <p id="total" class="total-amount"></p>
+            <!-- <p id="total" class="total-amount"></p> -->
         </main>
-
         <script src="checkout.js"></script>
     </body>
 </html>

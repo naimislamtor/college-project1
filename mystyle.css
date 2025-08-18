@@ -18,6 +18,8 @@
     border-radius: 10px;
     border: none;
     cursor: pointer;
+    background-color: #4e47ff;
+    color: white;
 }
 .btn-primary:hover {
     background-color: rgb(41, 233, 35);
@@ -40,7 +42,7 @@ ul.nav-item {
 }
 
 .landing-header {
-    background-image: url(img/background.jpg);
+    background-image: url(img/Hero-bg.png);
     height: 100vh;
     background-repeat: no-repeat;
     background-size: cover;
@@ -71,10 +73,11 @@ ul.nav-item {
 
 .nav-item li {
     margin-left: 20px;
-    background-color: white;
+    background-color: #4e47ff;
     padding: 12px 30px;
     font-size: 16px;
     border-radius: 10px;
+    color: white;
 }
 .nav-item li:hover {
     background-color: rgb(41, 233, 35);
@@ -154,7 +157,7 @@ ul.nav-item {
         rgb(0, 255, 0),
         rgb(255, 0, 255)
     );
-    background-size: 400% 100%; /* gradient অনেক বড় */
+    background-size: 400% 100%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     animation: gradientMove 12s linear infinite;

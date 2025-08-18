@@ -142,3 +142,18 @@ main {
 .coupon-section button:hover {
     background: #e0a800;
 }
+
+.btn {
+    background-color: #17a2b8;
+    margin: 10px 0px;
+}
+
+.total-amount {
+    font-size: 22px;
+    font-weight: bold;
+}
+.place-order {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}

@@ -1,24 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Mini Shop</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <h1>Welcome to Mini Shop</h1>
-        <nav>
-            <a href="products.html">Products</a>
-            <a href="cart.html">Cart</a>
-        </nav>
-    </header>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Book Shop</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="mystyle.css" />
+    </head>
+    <body>
+        <!-- Header -->
+        <header class="landing-header">
+            <div class="header-menu flex">
+                <h1 class="logo inter-font">BOOK SHOP</h1>
+                <nav>
+                    <ul class="nav-item">
+                        <a href="index.html"><li>Home</li></a>
+                        <a href="products.html"><li>Books</li></a>
+                        <a href="cart.html"><li>Cart</li></a>
+                    </ul>
+                    <!-- <a href="checkout.html">Checkout</a> -->
+                </nav>
+            </div>
+        </header>
 
-    <main>
-        <h2>Home Page</h2>
-        <p>Click on Products to see our items.</p>
-    </main>
+        <!-- Main Content -->
+        <main>
+            <h2>Welcome to Book Shop!</h2>
+            <p>Browse our collection of books and add them to your cart.</p>
+            <a href="products.html" class="btn">View Books</a>
+        </main>
 
-</body>
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 Book Shop. All rights reserved.</p>
+        </footer>
+    </body>
 </html>

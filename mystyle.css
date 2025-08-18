@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* custom CSS */
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.inter-font {
+    font-family: 'Inter', sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+ul.nav-item {
+    padding: 0;
+    margin: 0;
+    list-style: none; /* optional, bullet remove করতে */
+}
+
+.landing-header {
+    background-image: url(img/background.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.header-menu {
+    max-width: 1140px;
+    margin: 0px auto;
+    padding-top: 20px;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 50px;
+    color: #f5f5f5;
+    font-weight: 900;
+}
+
+.nav-item {
+    list-style-type: none;
+    display: flex;
+}
+
+.nav-item li {
+    margin-left: 20px;
+    background-color: white;
+    padding: 10px;
+    font-size: 22px;
+    border-radius: 10px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: rgb(24, 0, 241);
+}

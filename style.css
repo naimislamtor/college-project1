@@ -28,6 +28,11 @@ main {
     margin-bottom: 10px;
 }
 
+.cart-item h3 {
+    color: #1900f7;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
 .cart-item div button {
     padding: 5px 10px;
     margin-right: 5px;
@@ -36,6 +41,7 @@ main {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    margin-top: 10px;
 }
 
 .cart-item div button:hover {
@@ -57,7 +63,8 @@ main {
 
 /* Clear Cart */
 #clear-cart {
-    padding: 8px 15px;
+    padding: 10px 20px;
+    font-size: 16px;
     background: #ffc107;
     color: #333;
     border: none;
@@ -73,14 +80,27 @@ main {
 /* Quantity Input */
 .product-card input.quantity {
     width: 50px;
-    padding: 5px;
+    padding: 15px;
     margin-top: 10px;
     margin-right: 5px;
     text-align: center;
     border: 1px solid #ccc;
     border-radius: 5px;
 }
+.input-field {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
 
+.input-field:focus {
+    border-color: #5b9bd5;
+    box-shadow: 0 0 5px rgba(91, 155, 213, 0.5);
+}
 /* Checkout Button */
 .checkout-btn {
     padding: 10px 20px;
@@ -115,6 +135,7 @@ main {
     background: #ffc107;
     color: #000;
     border-radius: 5px;
+    margin-bottom: 20px;
     cursor: pointer;
 }
 

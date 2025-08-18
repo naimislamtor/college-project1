@@ -280,3 +280,11 @@ ul.nav-item {
     font-size: 1.1rem;
     color: #4e47ff;
 }
+
+.cart-style {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #4e47ff;
+    margin: 20px auto;
+}

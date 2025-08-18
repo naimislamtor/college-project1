@@ -4,50 +4,81 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Checkout | Book Shop</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="mystyle.css" />
         <link rel="stylesheet" href="style.css" />
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     </head>
     <body>
         <!-- Header -->
         <header>
-            <h1>Book Shop</h1>
-            <nav>
-                <a href="index.html">Home</a>
-                <a href="products.html">Books</a>
-                <a href="cart.html">Cart</a>
-            </nav>
+            <div class="header-menu flex">
+                <h1 class="logo inter-font gradient">BOOK SHOP</h1>
+                <nav>
+                    <ul class="nav-item">
+                        <a href="index.html"><li>Home</li></a>
+                        <a href="products.html"><li>Books</li></a>
+                        <a href="cart.html"><li>Cart</li></a>
+                    </ul>
+                    <!-- <a href="checkout.html">Checkout</a> -->
+                </nav>
+            </div>
         </header>
 
         <!-- Main Content -->
         <main>
             <h2>Checkout</h2>
             <form id="checkout-form">
-                <input type="text" placeholder="Full Name" required />
-                <input type="text" placeholder="Address" required />
-                <input type="text" placeholder="Phone Number" required />
+                <input
+                    class="input-field"
+                    type="text"
+                    placeholder="Address"
+                    required
+                />
+                <input
+                    class="input-field"
+                    type="text"
+                    placeholder="Phone Number"
+                    required
+                />
+                <input
+                    class="input-field"
+                    type="text"
+                    placeholder="Full Name"
+                    required
+                />
 
                 <!-- Coupon Section -->
                 <div class="coupon-section">
                     <input
                         type="text"
+                        class="input-field"
                         id="coupon-code"
                         placeholder="Enter coupon code"
                     />
-                    <button id="apply-coupon" type="button">
+                    <button
+                        id="apply-coupon"
+                        class="apply-coupon-btn"
+                        type="button"
+                    >
                         Apply Coupon
                     </button>
                     <p
                         id="discount-msg"
+                        class="discount-msg"
                         style="color: green; font-weight: bold"
                     ></p>
                 </div>
 
                 <!-- Place Order -->
-                <button type="submit">Place Order</button>
+                <button class="submit-btn" type="submit">Place Order</button>
             </form>
 
             <!-- Total Amount -->
-            <p id="total"></p>
+            <p id="total" class="total-amount"></p>
         </main>
 
         <script src="checkout.js"></script>

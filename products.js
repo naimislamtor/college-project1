@@ -56,7 +56,7 @@ function renderProducts(list) {
             <h3>${product.name}</h3>
             <p>Subject Code: ${product.code}</p>
             <p>Semester: ${product.semester}</p>
-            <p>Price: $${product.price}</p>
+            <p class="price">Price: $${product.price}</p>
             <input type="number" min="1" value="1" class="quantity">
             <button>Add to Cart</button>
         `;

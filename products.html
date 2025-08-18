@@ -15,7 +15,7 @@
         <!-- Header -->
         <header>
             <div class="header-menu flex">
-                <h1 class="logo inter-font">BOOK SHOP</h1>
+                <h1 class="logo inter-font gradient">BOOK SHOP</h1>
                 <nav>
                     <ul class="nav-item">
                         <a href="index.html"><li>Home</li></a>
@@ -27,18 +27,24 @@
             </div>
         </header>
         <!-- Main Content -->
-        <main>
-            <h2>Our Books</h2>
-
+        <main class="width">
             <!-- Search & Sort -->
-            <div class="product-controls">
-                <input type="text" id="search" placeholder="Search Books..." />
-                <select id="sort">
-                    <option value="">Sort By</option>
-                    <option value="low-high">Price: Low → High</option>
-                    <option value="high-low">Price: High → Low</option>
-                </select>
-            </div>
+            <section class="book-search">
+                <h2 class="Product-title inter-font">Our Books</h2>
+
+                <div class="product-controls">
+                    <input
+                        type="text"
+                        id="search"
+                        placeholder="Search Books..."
+                    />
+                    <select id="sort">
+                        <option value="">Sort By</option>
+                        <option value="low-high">Price: Low → High</option>
+                        <option value="high-low">Price: High → Low</option>
+                    </select>
+                </div>
+            </section>
 
             <!-- Product List -->
             <div class="product-list">
